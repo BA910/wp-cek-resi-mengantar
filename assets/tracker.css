@@ -1,0 +1,228 @@
+.mcr-container {
+    max-width: 600px;
+    margin: 24px auto;
+    font-family: inherit;
+}
+
+.mcr-form {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.mcr-input {
+    flex: 1;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.mcr-input:focus {
+    border-color: #0f172a;
+}
+
+.mcr-btn {
+    padding: 12px 22px;
+    background: #0f172a;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: opacity 0.2s;
+}
+
+.mcr-btn:hover {
+    opacity: 0.9;
+}
+
+.mcr-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.mcr-loading {
+    color: #64748b;
+    font-size: 14px;
+    padding: 8px 0;
+}
+
+.mcr-alert {
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.mcr-alert-error {
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+}
+
+.mcr-card {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #f8fafc;
+    padding: 18px;
+}
+
+.mcr-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.mcr-label {
+    display: block;
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 2px;
+}
+
+.mcr-awb {
+    font-size: 18px;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.mcr-badge {
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 999px;
+    text-transform: uppercase;
+}
+
+.mcr-badge-info {
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.mcr-badge-success {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.mcr-badge-danger {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.mcr-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.mcr-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.mcr-key {
+    color: #64748b;
+    flex-shrink: 0;
+}
+
+.mcr-val {
+    color: #1e293b;
+    font-weight: 500;
+    text-align: right;
+}
+
+/* Timeline Riwayat Paket */
+.mcr-timeline-wrap {
+    margin-top: 18px;
+    padding-top: 16px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.mcr-timeline-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.mcr-timeline {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.mcr-tl-item {
+    position: relative;
+    padding-left: 22px;
+    padding-bottom: 16px;
+    border-left: 2px solid #cbd5e1;
+    margin-left: 6px;
+}
+
+.mcr-tl-item:last-child {
+    border-left-color: transparent;
+    padding-bottom: 0;
+}
+
+.mcr-tl-dot {
+    position: absolute;
+    left: -6px;
+    top: 3px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #94a3b8;
+}
+
+.mcr-tl-latest .mcr-tl-dot {
+    background: #2563eb;
+    box-shadow: 0 0 0 3px #dbeafe;
+}
+
+.mcr-tl-time {
+    font-size: 12px;
+    color: #64748b;
+    margin-bottom: 2px;
+}
+
+.mcr-tl-status {
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.mcr-tl-latest .mcr-tl-status {
+    color: #0f172a;
+}
+
+.mcr-tl-desc {
+    font-size: 13px;
+    color: #475569;
+    margin-top: 2px;
+}
+
+@media (max-width: 480px) {
+    .mcr-form {
+        flex-direction: column;
+    }
+    .mcr-row {
+        flex-direction: column;
+        gap: 2px;
+    }
+    .mcr-val {
+        text-align: left;
+    }
+}
