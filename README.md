@@ -6,13 +6,13 @@ License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Buyme a Coffe ! Kopi Kenangan Mantan as always btw...
->> https://huzztip.lol/ba910 <<
+>> https://huzztip.lol/BA910 
 
 # Cek Resi Mengantar (WordPress Plugin)
 
 Plugin WordPress ringan untuk menampilkan halaman pelacakan resi (AWB) dan Order ID publik menggunakan **Mengantar Public API**, dilengkapi penerima **Webhook (HMAC-SHA256)** untuk mencatat riwayat perjalanan paket secara otomatis.
 
-> **Disclaimer:** Ini adalah plugin integrasi tidak resmi (*UNOFFICIAL*) dan tidak berafiliasi langsung dengan Mengantar.
+> **Disclaimer:** Ini adalah plugin integrasi tidak resmi (*UNOFFICIAL*) dan tidak berafiliasi langsung dengan mengantar.com
 
 ## Fitur
 - Form cek resi publik via shortcode `[cek_resi_mengantar]`.
