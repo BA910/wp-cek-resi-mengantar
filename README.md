@@ -6,7 +6,10 @@ License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Buyme a Coffe ! Kopi Kenangan Mantan as always btw...
->> https://huzztip.lol/BA910 
+>> https://huzztip.lol/BA910
+>> 
+>> <img width="200" height="260" alt="huzztip-qr-ba910" src="https://github.com/user-attachments/assets/664ffc6d-4f33-4bbc-8583-7ba03bc22527" />
+
 
 # Cek Resi Mengantar (WordPress Plugin)
 
